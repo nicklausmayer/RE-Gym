@@ -1,0 +1,272 @@
+/*Credits to W3Schools for much of the base code for this file*/
+html { color-scheme: light dark; }
+
+body { 
+    width: 60em; margin: 0 auto;
+    font-family: Helvetica, Tahoma, Verdana, Arial, sans-serif;
+}
+h1 {
+    color: #b91010;
+}
+
+nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        display: flex;
+        background-color: #262626;
+}
+nav ul li {
+    float: left;
+}
+nav ul li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-align: center;
+    text-decoration: none;
+}
+nav ul li a:hover:not(.active) {
+    background-color: #111111;
+}
+nav ul li a.active {
+    background-color: #b91010;
+}
+
+/* ---- Begin Challenge Styling --- */
+
+div.blocks {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+div.block {
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    min-height: 100px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #262626;
+    color: #b91010;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+div.block p {
+    margin: 10px 10px;
+    text-align: left;
+    bottom: 0;
+    font-size: 1em;
+}
+
+div.block h3 {
+    margin: 0;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+div.block:hover {
+    background-color: #1e1e1e;
+    color: #d81414;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+#challenge_details {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    color: #b91010;
+    background-color: #111111;
+    border: 1px solid #333333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    overflow: hidden;
+}
+
+#flag_input[type=text] {
+    width: 80%;
+    background-color: #171717;
+    margin: 5px;
+    padding: 5px;
+    border: 2px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+#challenge_close_btn {
+    padding: 5px 10px;
+    width: 10px;
+    height: 10 px;
+    border: none;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #b91010;
+    cursor: pointer;
+}
+
+#submit_flag_btn {
+    border-radius: 8px;
+    background-color: #b91010;
+    color: #111111;
+    height: 25px;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+#submit_flag_btn:hover {
+    background-color: #a00f0f;
+    color: #111111;
+}
+
+/* ---- End Challenge Styling --- */
+
+div.footer {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    color: #b91010;
+    text-align: justify;
+}
+
+div.footer p {
+    font-weight: bold;
+    font-size: 8px;
+}
+
+/* ---- Begin Webshell Styling --- */
+
+#webshell_open_btn {
+    align-self: right;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #333333;
+    color: #b91010;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#webshell_open_btn:hover {
+    background-color: #111111;
+    color: #d81414;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+#webshell_max {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    width: 125em;
+    height: 600px;
+    border-radius: 8px;
+    font-size: 8px;
+    text-align: center;
+    background: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#webshell_max iframe {
+    border: none;
+    width: 100%;
+    height: 98%;
+    display: block;
+}
+
+#webshell_buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    width: 100%;
+    padding: 5px 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+
+    background-color: transparent;
+    color: #b91010;
+}
+
+#webshell_buttons p {
+    margin: 0;
+    text-align: center;
+}
+
+#webshell_controls {
+    position: absolute;
+    right: 10px;
+    width: 10px;
+    height: 10px;
+    margin-top: -10px;
+    margin-right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#webshell_buttons button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #b91010;
+    cursor: pointer;
+}
+
+#webshell_min {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    right: 20px;
+    cursor: pointer;
+
+    background-color: #333333;
+    color: #b91010;
+    border-radius: 8px 8px 0 0;
+    min-width: 220px;
+}
+
+#webshell_min_buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 5px 10px;
+}
+
+#webshell_min_buttons p {
+    margin: 0;
+    padding-right: 50px;
+    text-align: center;
+}
+
+.webshell_min_controls {
+    position: absolute;
+    right: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.webshell_min_controls button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #333333;
+    color: #b91010;
+    cursor: pointer;
+}

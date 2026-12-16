@@ -1,0 +1,56 @@
+services:
+  re_gym:
+    build:
+      context: platform/
+      dockerfile: docker/platform.Dockerfile
+    
+    image: re-gym:latest
+    container_name: re-gym
+
+    ports:
+      - "80:80"
+    
+    networks:
+      - platform
+      - workspace
+  
+  webshell:
+    build:
+      context: platform
+      dockerfile: docker/webshell.Dockerfile
+    
+    # needed for bpf(), tracefs, and ptrace labs
+    # uncomment when tracing challenges are added
+    # privileged: true
+    # security_opt:
+    #   - seccomp=unconfined
+    #   - apparmor=unconfined
+
+    image: webshell:latest
+    container_name: webshell
+
+    expose:
+      - "7681"
+    
+    networks:
+      - workspace
+    
+    volumes:
+      - webshell_challenges:/challenges
+
+    working_dir: /challenges
+
+volumes:
+  webshell_challenges:
+    driver: local
+    driver_opts:
+      type: none
+      device: ${PWD}/platform/webshell/challenges
+      o: bind
+
+networks:
+  platform:
+    driver: bridge
+  workspace:
+    internal: true
+

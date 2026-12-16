@@ -1,0 +1,22 @@
+{
+    "challenges":[
+        {
+            "id": "1",
+            "name":"Basic Static Analysis",
+            "description":"Strings in C are not hidden at all! Even if you dont end up using a string in the program, it can be found simply. Test how well you can pull strings in this challenge. Find challenge files using the webshell in the 'static-analyis' directory: `cd static-analysis`",
+            "flag":"flag{str1ng5_k1nG_958475}"
+        },
+        {
+            "id": "2",
+            "name":"GDB Basics",
+            "description": "test description 2",
+            "flag":"flag{}"
+        },
+        {
+            "id": "3",
+            "name":"Registers Basics",
+            "description": "test description 3",
+            "flag":"flag{}"
+        }
+    ]
+}

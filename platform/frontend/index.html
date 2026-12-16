@@ -1,0 +1,62 @@
+<!--Credits to W3Schools for much of the base code for this file-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Challenges | RE-Gym</title>
+        <link rel="stylesheet" href="styles.css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Reverse Engineering Gym</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Challenges</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+        <div class="content">
+            <h2>Welcome to the Reverse Engineering Gym!</h2>
+            <p>This is a platform for practicing reverse engineering skills through various challenges.</p>
+            <p>Navigate through the challenges, explore the library, and learn more about reverse engineering.</p>
+        </div>
+        <div id="challenge_blocks" class="blocks"></div>
+
+        <div id="challenge_details">
+            <button id="challenge_close_btn" onclick="closePopupWindow()">X</button>
+            <div id="challenge_content"></div>
+        </div>
+        <button id="webshell_open_btn" onclick="openWebshell()">Open Webshell</button>
+        
+        <div id="webshell_max">
+            <div id="webshell_buttons">
+                <p>RE-GYM Webshell</p>
+                <div id="webshell_controls">
+                    <button id="webshell_min_btn" onclick="minimizeWebshell()">V</button>
+                    <button id="webshell_close_btn" onclick="closeWebshell()">X</button>
+                </div>
+            </div>
+            <iframe
+                src="/terminal/"
+                title="RE-Gym Webshell"
+                allow="clipboard-read; clipboard-write">
+            </iframe>
+        </div>
+
+        
+        <div id="webshell_min">
+            <div id="webshell_min_buttons">
+                <p>RE-GYM Webshell</p>
+                <div class="webshell_min_controls">
+                    <button id="webshell_max_btn" onclick="maximizeWebShell()">^</button>
+                    <button id="webshell_min_close_btn" onclick="closeWebshell()">X</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>RE-Gym | By Nicklaus Mayer [nicklaus.j.mayer@gmail.com]</p>
+        </div>
+        <script src="main.js">
+        </script>
+    </body>
+</html>

@@ -1,34 +1,37 @@
-<h1>Title</h1>
+# Reverse Engineering Gym
+A containerized platform to explore reverse engineering. Developed for my CISS 423 Winter 2026 Final Project.
+Flags will be in the format flag{re_gym_is_here_123456}
 
-<h2>Description</h2>
-Insert description here
-<br/>
+## Setup
+
+To set up the lab:
+Install Docker Engine
+    - Windows: https://docs.docker.com/desktop/setup/install/windows-install/
+    - Mac: https://docs.docker.com/desktop/setup/install/mac-install/
+    - Linux : https://docs.docker.com/engine/install
+
+Run the following command to build and start the enviornment (on any platform from the /project directory):
+    `docker compose -f ./compose.yaml up -d --build`
+
+Access the platform on your local machine at:
+    http://localhost
+
+Run the following command to shut down the container (should complete after you're done sovlving challenges for the day):
+    `docker compose -f .compose.yaml down`
+
+## Languages Used
+Python
+Javascript
+
+## Technologies Used
+Docker
+Flask RESTful API
+
+# TODO (in no particular order)
+Implement SQL Database for backend to manage challenges and library
+Have ttyd run as re-gym user
+Develop more challenges for platform
+Develop library front-end and API calls
 
 
-<h2>Languages and Utilities Used</h2>
-
-- <b>Language</b> 
-- <b>Utilities</b>
-
-<h2>Environments Used</h2>
-
-- <b>Enviorment</b>
-
-<h2>Program walk-through:</h2>
-
-<p>
-Step 1: <br/>
-<img src="imgurimg" height="80%" width="80%" alt="alt text"/>
-<br/>
-<br/>
-</p>
-
-<!--
- ```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
---!>
+Questions or want to contribute? Contact me at [email](mailto:nicklaus.j.mayer@gmail.com)
