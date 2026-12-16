@@ -20,12 +20,12 @@ Run the following command to shut down the container (should run after you're do
     `docker compose -f .compose.yaml down`
 
 ## Languages Used
-Python
-Javascript
+- Python
+- Javascript
 
 ## Technologies Used
-Docker
-Flask RESTful API
+- Docker
+- Flask RESTful API
 
 # TODO (in no particular order)
 - Implement SQL Database for backend to manage challenges and library
